@@ -59,3 +59,18 @@ var mename="Nurel"
 console.log(mename);
 
 
+let c= 5
+let z= 8
+let sum= c + z 
+console.log(sum);
+
+
+let o= 12
+let p= 4
+let product= o * p
+console.log(product);
+
+let n= 30
+let w= 10
+let quotient= n / w
+console.log(quotient);
